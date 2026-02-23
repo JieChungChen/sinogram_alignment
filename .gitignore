@@ -1,0 +1,5 @@
+*.pt
+*.pyc
+
+AI_align/
+Sino_Train/
